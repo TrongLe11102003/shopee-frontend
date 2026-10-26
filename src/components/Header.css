@@ -1,0 +1,110 @@
+.shopee-header-container {
+  width: 100%;
+  background: linear-gradient(-180deg, #f53d2d, #f63);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP BAR */
+
+.shopee-top-bar {
+  font-size: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.top-bar-content {
+  height: 28px;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-content span {
+  cursor: pointer;
+  opacity: 0.95;
+}
+
+.top-bar-content span:hover {
+  opacity: 1;
+}
+
+/* MAIN HEADER */
+
+.shopee-main-header {
+  padding: 10px 0 18px;
+}
+
+.shopee-main-header a {
+  text-decoration: none;
+}
+
+/* SEARCH BOX */
+
+.shopee-main-header input {
+  border: none;
+  font-size: 14px;
+}
+
+.shopee-main-header input::placeholder {
+  color: #999;
+}
+
+.shopee-main-header button {
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shopee-main-header button:hover {
+  filter: brightness(0.95);
+}
+
+/* CART */
+
+.shopee-main-header .relative {
+  cursor: pointer;
+}
+
+/* DROPDOWN MENU */
+
+/* Căn chỉnh vị trí menu đổ xuống */
+.group .absolute {
+  border-radius: 2px;
+  min-width: 150px; /* Tăng nhẹ độ rộng để chữ không bị kích */
+  box-shadow: 0 1px 3.125rem 0 rgba(0, 0, 0, 0.2);
+  transform-origin: top right;
+  animation: header-fade-in 0.2s ease-in; /* Thêm hiệu ứng hiện ra */
+}
+
+/* Kiểu dáng cho từng mục trong menu (bao gồm cả Link và button) */
+.group a,
+.group button {
+  display: block;
+  font-size: 14px;
+  width: 100%;
+  text-align: left;
+  background: none;
+  padding: 10px 15px;
+  color: #333;
+  transition: all 0.2s;
+}
+
+/* Hiệu ứng Hover - Đổi màu giống Shopee (#f8f8f8 và chữ xanh/cam) */
+.group a:hover,
+.group button:hover {
+  background-color: #fafafa;
+  color: #00bfa5; /* Màu xanh ngọc Shopee hoặc đổi thành #ee4d2d nếu thích màu cam */
+}
+
+/* Hiệu ứng hiện dần lên */
+@keyframes header-fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
